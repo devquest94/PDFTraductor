@@ -1,0 +1,37 @@
+# Technical glossary curated for PDFMathTranslate / MiniMax translation.
+# Lines beginning with '#' are comments and are ignored.
+# Blank lines are ignored.
+# Matching is case-insensitive (lower-cased on load).
+# These names must remain unchanged in the translated output.
+c#
+.net
+asp.net core
+blazor
+razor
+ef core
+entity framework core
+linq
+nuget
+msbuild
+visual studio
+vs code
+github
+openapi
+swagger
+webassembly
+signalr
+grpc
+graphql
+xunit
+powershell
+runtime
+framework
+sdk
+cli
+middleware
+endpoint
+hot reload
+aot
+nullable
+boxing
+stack trace
