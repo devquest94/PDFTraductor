@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PDFTraductor.Api/PDFTraductor.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PDFTraductor.Tests/PDFTraductor.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/PDFTraductor.Benchmarks/PDFTraductor.Benchmarks.csproj" />
+  </Folder>
+</Solution>
