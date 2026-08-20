@@ -33,6 +33,10 @@ appsettings.*.Local.json
 *.log
 logs/
 
+## Test artefacts
+TestResults/
+*.dmp
+
 ## OS
 Thumbs.db
 .DS_Store
